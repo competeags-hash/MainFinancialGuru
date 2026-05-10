@@ -1,0 +1,9 @@
+transformers
+sentence-transformers
+faiss-cpu
+gradio
+pandas
+requests
+beautifulsoup4
+pypdf
+torch

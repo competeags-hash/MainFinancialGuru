@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ── Financial Guru AI (project-specific) ────────────────────────────
+# Generated FAISS index + metadata (regenerable via build_index.py)
+embeddings/faiss_index/
+embeddings/metadata.pkl
+
+# Scraped / processed data (large, user-specific)
+data/raw/*.txt
+data/raw/*.pdf
+data/raw/*.html
+data/raw/*.htm
+data/raw/metadata.json
+data/processed/
+
+# Keep the directory structure via .gitkeep
+!data/raw/.gitkeep
+!embeddings/faiss_index/.gitkeep
